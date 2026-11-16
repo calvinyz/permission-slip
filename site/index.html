@@ -148,10 +148,6 @@
     .reply b { color: var(--night-ink); }
 
     /* ---------- Video ---------- */
-    .video { aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: var(--night); border: 1px solid var(--night-line); display: grid; place-items: center; color: var(--night-muted); margin: 0; }
-    .video video { width: 100%; height: 100%; display: block; }
-    .video .soon { text-align: center; padding: 24px; }
-    .video .soon b { display: block; color: var(--night-ink); font-size: 22px; margin-bottom: 6px; }
 
     /* ---------- Steps ---------- */
     /* A numbered rail: the steps sit on one line rather than in boxes. */
@@ -248,7 +244,6 @@
       <nav aria-label="Sections">
         <a class="optional" href="#try">Try it</a>
         <a class="optional" href="#how">How it works</a>
-        <a class="optional" href="#demo">Demo</a>
         <a class="pill" href="https://github.com/calvinyz/permission-slip">GitHub</a>
       </nav>
     </div>
@@ -263,7 +258,7 @@
         <p class="lede">Agents can already book flights and buy things for you. Permission Slip makes them ask before they spend company money, gives each approved purchase a card that works only for that purchase, and codes the charge when it settles.</p>
         <div class="actions">
           <a class="btn primary" href="#try">Try to get one approved</a>
-          <a class="btn ghost" href="#demo">Watch the demo</a>
+          <a class="btn ghost" href="#how">How it works</a>
         </div>
         </div>
         <div class="log" aria-hidden="true">
@@ -339,17 +334,6 @@
       </div>
     </section>
 
-    <section class="light" id="demo" style="padding-top:0">
-      <div class="wrap">
-        <h2 class="reveal">Watch a real run</h2>
-        <p class="section-lede reveal">Maya asks Muse to book a round trip to San Francisco. Muse finds the flights and asks Permission Slip. The meeting is checked against her calendar, the fare against policy, and the approved card is charged, matched and coded.</p>
-        <!-- Replace the placeholder with the final cut, e.g. <video controls preload="metadata" src="demo.mp4"></video> -->
-        <figure class="video" id="demo-video">
-          <div class="soon"><b>Demo video coming soon</b>The full walkthrough will be here.</div>
-        </figure>
-      </div>
-    </section>
-
     <section class="light" id="how" style="padding-top:0">
       <div class="wrap">
         <h2 class="reveal">How it works</h2>
@@ -400,7 +384,7 @@
         </div>
         <nav aria-label="Footer">
           <a href="#try">Try it</a>
-          <a href="#demo">Demo</a>
+          <a href="#how">How it works</a>
           <a href="https://github.com/calvinyz/permission-slip">Source on GitHub</a>
         </nav>
       </div>
